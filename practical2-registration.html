@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>InnovateX Registration</title>
+<style>
+body{font-family:Arial;background:#fff7ed;padding:25px;color:#292524}.card{max-width:550px;margin:auto;background:white;padding:25px;border-radius:12px;border:1px solid #fed7aa}
+h1{color:#c2410c}label{display:block;margin:13px 0 5px;font-weight:bold}input:not([type=checkbox]),select{width:100%;padding:10px;box-sizing:border-box;border:1px solid #a8a29e;border-radius:5px}
+button{margin:18px 8px 0 0;padding:10px 18px;border:0;border-radius:5px;cursor:pointer}button[type=submit]{background:#c2410c;color:white}
+</style></head><body><main class="card"><h1>InnovateX - College Innovation Day</h1><p>Register for a day of technology demonstrations and creative activities.</p>
+<form action="#" method="post">
+<label for="name">Participant Name</label><input id="name" name="name" type="text" required>
+<label for="email">Email Address</label><input id="email" name="email" type="email" required>
+<label for="phone">Phone Number</label><input id="phone" name="phone" type="tel" pattern="[0-9]{10}" title="Enter 10 digits" required>
+<label for="dob">Date of Birth</label><input id="dob" name="dob" type="date" required>
+<label for="category">Event Category</label><select id="category" name="category" required><option value="">Select category</option><option>Innovation Presentation</option><option>Web Development</option><option>Quiz Competition</option></select>
+<p><input id="terms" type="checkbox" required><label for="terms" style="display:inline;font-weight:normal">I accept the event terms and conditions.</label></p>
+<button type="submit">Register</button><button type="reset">Reset</button></form></main></body></html>
